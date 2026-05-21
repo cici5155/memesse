@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1779303753152",
+      "username": "илья",
+      "password": "$2b$10$hGYdvGAMlWeOLYvPo9SGduEHpdWYdWYVdERHLQPaXaS1zhC7xnN1."
+    },
+    {
+      "id": "1779303787733",
+      "username": "илюшка",
+      "password": "$2b$10$8g5MJ/mJLxICDpMFtTzvAeyUc3qDZbKuXhEPhKv.y6y6JITKBbXGq"
+    }
+  ],
+  "messages": [
+    {
+      "id": "1779303760408",
+      "username": "илья",
+      "text": "привет",
+      "time": "22:02"
+    },
+    {
+      "id": "1779303794129",
+      "username": "илюшка",
+      "text": "приветик",
+      "time": "22:03"
+    }
+  ]
+}
